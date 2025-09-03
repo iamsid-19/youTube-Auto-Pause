@@ -43,4 +43,3 @@ Contributions are what make the open-source community such an amazing place to l
 
 ---
 
-_This project is open source and licensed under the MIT License._
