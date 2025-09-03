@@ -47,4 +47,4 @@ Contributions are what make the open-source community such an amazing place to l
 
 # youTube-Auto-Pause
 Automatically pauses YouTube videos when you switch tabs or applications.
->>>>>>> 7cefdbd2591822584031bb5841ee5ae7656bf566
+
