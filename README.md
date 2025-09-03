@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # YouTube Pause & Resume
 
 An extension that automatically pauses YouTube videos when you leave the browser tab or switch to another application, and resumes playback when you return.
@@ -44,7 +44,7 @@ Contributions are what make the open-source community such an amazing place to l
 
 ---
 
-=======
+
 # youTube-Auto-Pause
 Automatically pauses YouTube videos when you switch tabs or applications.
 >>>>>>> 7cefdbd2591822584031bb5841ee5ae7656bf566
